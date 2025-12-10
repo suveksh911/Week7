@@ -1,0 +1,16 @@
+﻿@page "/profile"
+
+<h2>Student Profile</h2>
+
+<img src="https://static.vecteezy.com/system/resources/previews/070/276/157/non_2x/a-field-of-pink-flowers-at-sunset-free-photo.jpg" width="200" />
+
+<p><strong>Name:</strong> @studentName</p>
+<p><strong>Course:</strong> @courseName</p>
+<p><strong>Batch:</strong> @batchYear</p>
+
+@code {
+    string photoPath = "images/student1.jpg";
+    string studentName = "Suveksha Chaudhary";
+    string courseName = ".NET MAUI Hybrid Training";
+    string batchYear = "2025";
+}
